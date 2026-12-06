@@ -1,4 +1,3 @@
-package Dailytest;
 import java.io.*;
 import java.util.*;
 public class Mr_ABC_Article {
