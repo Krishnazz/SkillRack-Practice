@@ -12,7 +12,7 @@ public class doubles_repeated {
 			al.add(i);
 		}
 		int k=2;
-		for(int i=1;i<al.size();i++) {
+		for(int i=1;i<al.size();i++) {00
 			
 			if(al.get(i-1)==al.get(i)) {
 				al.set(i-1,al.get(i)*k);
